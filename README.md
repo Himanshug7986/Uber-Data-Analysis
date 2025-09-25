@@ -1,4 +1,4 @@
-Uber Data Analysis 🚕
+#Uber Data Analysis 🚕
 A web application built with Streamlit showing Exploratory Data Analysis (EDA) on a Uber rides dataset for the National Capital Region (NCR). This dashboard provides insights into booking patterns, revenue, vehicle performance, and customer behavior.
 
 📊 Dashboard Preview
@@ -75,4 +75,3 @@ The application should now be running in your web browser!
 ├── ncr_ride_bookings.csv     # The dataset used for the analysis
 ├── requirements.txt        # Python dependencies for the project
 └── README.md               # You are here!
-# Uber-Data-Analysis
